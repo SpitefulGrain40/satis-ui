@@ -1,0 +1,87 @@
+/* Satis component styles. Class-namespaced (satis-*). Consumes tokens.css vars. */
+
+.satis-root, .satis-scope { font-family: var(--satis-sys); color: var(--satis-text); -webkit-font-smoothing: antialiased; line-height: 1.5; }
+
+/* ---- Eyebrow / numbers ---- */
+.satis-eyebrow { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--satis-text-secondary); }
+.satis-bignum { font-family: var(--satis-serif); font-size: 28px; font-weight: 600; line-height: 1; }
+.satis-bignum .satis-unit { font-family: var(--satis-sys); font-size: 14px; font-weight: 400; color: var(--satis-text-secondary); }
+
+/* ---- Button ---- */
+.satis-btn { font-family: var(--satis-sys); font-weight: 600; border-radius: var(--satis-r-md); cursor: pointer; border: 1px solid transparent; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: background .15s, border-color .15s, color .15s; }
+.satis-btn--md { min-height: 44px; padding: 0 18px; font-size: 14px; }
+.satis-btn--sm { min-height: 34px; padding: 0 12px; font-size: 13px; }
+.satis-btn--primary { background: var(--satis-sage); color: var(--satis-page); }
+.satis-btn--primary:hover { background: #97b8a7; }
+.satis-btn--secondary { background: transparent; border-color: var(--satis-border); color: var(--satis-text); }
+.satis-btn--secondary:hover { border-color: var(--satis-sage); }
+.satis-btn--ghost { background: transparent; color: var(--satis-text-secondary); }
+.satis-btn--ghost:hover { color: var(--satis-text); }
+.satis-btn--destructive { background: transparent; border-color: var(--satis-clay-deep); color: var(--satis-clay-deep); }
+.satis-btn--destructive:hover { background: rgba(184,122,109,.12); }
+.satis-btn:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ---- Card ---- */
+.satis-card { background: var(--satis-card); border: 1px solid var(--satis-border); border-radius: var(--satis-r-md); padding: 18px; }
+.satis-card--accent { background: var(--satis-forest-panel); border-color: var(--satis-forest-hero); }
+.satis-card__title { font-family: var(--satis-serif); font-size: 17px; font-weight: 600; }
+
+/* ---- Badge ---- */
+.satis-badge { display: inline-flex; align-items: center; font-family: var(--satis-sys); font-size: 10px; letter-spacing: .5px; padding: 3px 8px; border-radius: var(--satis-r-sm); font-weight: 600; }
+.satis-badge--success { color: var(--satis-success); background: rgba(47,206,133,.14); border: 1px solid rgba(47,206,133,.3); }
+.satis-badge--sage { color: var(--satis-sage); background: rgba(136,170,153,.12); border: 1px solid rgba(136,170,153,.25); }
+.satis-badge--honey { color: var(--satis-honey); background: rgba(196,168,120,.12); border: 1px solid rgba(196,168,120,.25); }
+.satis-badge--clay { color: var(--satis-clay-deep); background: rgba(184,122,109,.12); border: 1px solid rgba(184,122,109,.25); }
+.satis-badge--slate { color: var(--satis-slate); background: rgba(122,147,166,.12); border: 1px solid rgba(122,147,166,.25); }
+
+/* ---- Bottom nav ---- */
+.satis-nav { background: var(--satis-surface); border: 1px solid var(--satis-border); border-radius: 16px; padding: 12px 8px 10px; display: flex; justify-content: space-around; }
+.satis-tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 6px 0; cursor: pointer; background: none; border: 0; min-height: 48px; }
+.satis-tab__ic { color: var(--satis-text-secondary); display: flex; transition: color .15s; }
+.satis-tab__ic svg { width: 23px; height: 23px; display: block; }
+.satis-tab__name { font-family: var(--satis-serif); font-size: 11px; color: var(--satis-text-secondary); }
+.satis-tab__rule { height: 1.5px; width: 0; background: var(--satis-text); border-radius: 1px; transition: width .15s; margin-top: 3px; }
+.satis-tab--active .satis-tab__ic { color: var(--satis-text); }
+.satis-tab--active .satis-tab__name { color: var(--satis-text); font-weight: 600; }
+.satis-tab--active .satis-tab__rule { width: 44%; }
+@media (prefers-reduced-motion: reduce) { .satis-tab__rule { transition: none; } }
+
+/* ---- Progress bar ---- */
+.satis-progress__track { height: 6px; border-radius: 3px; background: var(--satis-border); overflow: hidden; }
+.satis-progress__fill { height: 100%; border-radius: 3px; transition: width .25s, background .25s; }
+
+/* ---- Input ---- */
+.satis-field { display: block; }
+.satis-field__label { display: block; font-family: var(--satis-sys); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--satis-text-secondary); margin-bottom: 6px; }
+.satis-field__input { width: 100%; background: var(--satis-surface); border: 1px solid var(--satis-border); border-radius: var(--satis-r-md); padding: 12px 14px; color: var(--satis-text); font-family: var(--satis-sys); font-size: 15px; outline: none; transition: border-color .15s; }
+.satis-field__input::placeholder { color: var(--satis-text-dim); }
+.satis-field__input:focus { border-color: var(--satis-sage); }
+.satis-field--error .satis-field__input { border-color: var(--satis-clay-deep); }
+.satis-field__error { font-family: var(--satis-sys); font-size: 13px; color: var(--satis-clay-deep); margin-top: 6px; }
+
+/* ---- Logo ---- */
+.satis-wordmark { font-family: var(--satis-serif); font-weight: 600; color: var(--satis-sage); display: inline-block; }
+.satis-wordmark__lead { position: relative; display: inline-block; letter-spacing: 0; }
+.satis-wordmark__rule { position: absolute; left: 50%; transform: translateX(-50%); background: currentColor; border-radius: 1px; }
+.satis-mark { display: inline-flex; align-items: center; justify-content: center; border-radius: 22%; }
+.satis-mark__s { position: relative; display: inline-block; font-family: var(--satis-serif); font-weight: 600; line-height: 1; }
+.satis-mark__rule { position: absolute; left: 50%; transform: translateX(-50%); background: currentColor; border-radius: 1px; }
+
+/* ---- Success / completion ---- */
+.satis-check { border-radius: 50%; background: var(--satis-success); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.satis-check svg { stroke: var(--satis-on-success); }
+.satis-completion { display: flex; align-items: center; gap: 10px; }
+.satis-goalcard { background: var(--satis-success); border-radius: var(--satis-r-md); padding: 14px 16px; color: var(--satis-on-success); }
+.satis-goalcard .satis-eyebrow { color: var(--satis-on-success); opacity: .65; }
+.satis-milestone { background: var(--satis-forest-bright); border: 1px solid var(--satis-success); border-radius: var(--satis-r-md); padding: 16px; box-shadow: 0 0 24px rgba(47,206,133,.28); }
+
+/* ---- States ---- */
+.satis-empty { text-align: center; padding: 32px 20px; border: 1px dashed var(--satis-border); border-radius: var(--satis-r-md); color: var(--satis-text-secondary); }
+.satis-empty__title { font-family: var(--satis-serif); font-size: 16px; font-weight: 600; color: var(--satis-text); margin-bottom: 6px; }
+@keyframes satis-shimmer { 0% { background-position: -200px 0; } 100% { background-position: 200px 0; } }
+.satis-skeleton { border-radius: var(--satis-r-sm); background: linear-gradient(90deg, var(--satis-card) 25%, var(--satis-border) 50%, var(--satis-card) 75%); background-size: 400px 100%; animation: satis-shimmer 1.4s infinite linear; }
+@media (prefers-reduced-motion: reduce) { .satis-skeleton { animation: none; } }
+
+/* ---- Charts ---- */
+.satis-chartcard { background: var(--satis-card); border: 1px solid var(--satis-border); border-radius: var(--satis-r-md); padding: 22px; }
+.satis-chart__head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 16px; }

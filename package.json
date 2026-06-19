@@ -1,0 +1,44 @@
+{
+  "name": "satis-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Satis design system — React component library",
+  "files": ["dist"],
+  "main": "./dist/satis-ui.umd.cjs",
+  "module": "./dist/satis-ui.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/satis-ui.js",
+      "require": "./dist/satis-ui.umd.cjs"
+    },
+    "./styles.css": "./dist/satis-ui.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6006 --no-open",
+    "build-storybook": "storybook build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@storybook/addon-essentials": "8.4.7",
+    "@storybook/react": "8.4.7",
+    "@storybook/react-vite": "8.4.7",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "storybook": "8.4.7",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vite-plugin-dts": "4.3.0"
+  }
+}

@@ -1,0 +1,74 @@
+/* Satis design tokens — single source of truth for the component library.
+   Mirrors SATIS_DESIGN_SYSTEM.md. */
+
+/* Literata — the brand serif (wordmark, headings, Coach/Doc, nav). */
+@import url("https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap");
+
+/* Numerals always Literata: digit-only faces layered ahead of the system
+   stack via --sys, so every figure renders serif with no per-number markup. */
+@font-face {
+  font-family: "LitNum";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/literata/files/literata-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0030-0039, U+002C, U+002E, U+0025, U+003A;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "LitNum";
+  src: url("https://cdn.jsdelivr.net/npm/@fontsource/literata/files/literata-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0030-0039, U+002C, U+002E, U+0025, U+003A;
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  /* Brand & reward */
+  --satis-sage: #88aa99;
+  --satis-success: #2fce85;
+  --satis-on-success: #06281a;
+
+  /* Forest surfaces (low → high elevation) */
+  --satis-page: #0a1410;
+  --satis-surface: #0e1c14;
+  --satis-card: #111f17;
+  --satis-border: #1c2e22;
+  --satis-modal: #243a2c;
+
+  /* Accent forests (UI interest, charts) */
+  --satis-forest-accent: #163020;
+  --satis-forest-panel: #1d4029;
+  --satis-forest-hero: #244e34;
+  --satis-forest-bright: #2c5b3d;
+
+  /* Secondary accents */
+  --satis-clay: #c4a087;
+  --satis-moss: #a8b572;
+  --satis-slate: #7a93a6;
+  --satis-honey: #c4a878;
+  --satis-clay-deep: #b87a6d;
+
+  /* Text */
+  --satis-text: #c8ddd2;
+  --satis-text-secondary: #7a9e8a;
+  --satis-text-dim: #4a6655;
+
+  /* Typography */
+  --satis-serif: "Literata", Georgia, serif;
+  --satis-sys: "LitNum", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+
+  /* Radius */
+  --satis-r-sm: 6px;
+  --satis-r-md: 12px;
+  --satis-r-lg: 18px;
+
+  /* Spacing scale (4px base) */
+  --satis-s1: 4px;  --satis-s2: 8px;  --satis-s3: 12px; --satis-s4: 16px;
+  --satis-s5: 20px; --satis-s6: 24px; --satis-s8: 32px; --satis-s10: 40px;
+}
+
+/* Base text helpers (opt-in; the library never forces global resets). */
+.satis-root {
+  font-family: var(--satis-sys);
+  color: var(--satis-text);
+  -webkit-font-smoothing: antialiased;
+}
