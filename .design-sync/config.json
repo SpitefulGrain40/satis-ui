@@ -1,0 +1,18 @@
+{
+  "projectId": "ab83edf5-c218-4f08-81df-44b158c7803b",
+  "shape": "storybook",
+  "pkg": "satis-ui",
+  "storybookStatic": ".design-sync/sb-reference",
+  "buildCmd": "npm run build",
+  "cssEntry": "./dist/satis-ui.css",
+  "titleMap": {
+    "Logo": "Wordmark",
+    "Charts": "BarChart",
+    "States": "EmptyState",
+    "Success": "GoalHitCard"
+  },
+  "overrides": {
+    "Input": { "cardMode": "column" }
+  },
+  "readmeHeader": ".design-sync/conventions.md"
+}
